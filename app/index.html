@@ -132,7 +132,7 @@
                
                 resultBox.className = 'result-box success';
                 resultBox.style.display = 'block';
-                resultBox.innerHTML = `مؤشر كتلة الجسم: ${data.bmi} <br> التصنيف: ${data.category}`;
+                resultBox.innerHTML = `Body Mass Index: ${data.bmi} <br> Category: ${data.category}`;
             } else {
                 throw new Error('Failed to calculate data from the server.');
             }
