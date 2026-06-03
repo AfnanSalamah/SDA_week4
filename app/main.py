@@ -34,12 +34,12 @@ def calculate_bmi(data: BMICalculatorInput):
     bmi = round(data.weight_kg / (height_m ** 2), 1)
     
     if bmi < 18.5:
-        category = "تحت الوزن الطبيعي (نحافة)"
+        category = "Underweight (thinness)"
     elif 18.5 <= bmi < 25:
-        category = "وزن طبيعي وصحي"
+        category ="Normal and healthy weight"
     elif 25 <= bmi < 30:
-        category = "زيادة في الوزن"
+        category = "weight gain"
     else:
-        category = "سمنة"
+        category = "Obesity"
         
     return {"bmi": bmi, "category": category}
